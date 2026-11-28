@@ -371,7 +371,7 @@
       return;
     }
 
-    if (event.key === getCurrentHotkey()) {
+    if (testPad && event.key === getCurrentHotkey()) {
       event.preventDefault();
       if (sim.running) {
         stopSimulation('Stopped');
@@ -410,11 +410,14 @@
      ======================================================================== */
   const copyHashBtn = document.getElementById('copy-hash-btn');
   const copyHashLabel = document.getElementById('copy-hash-label');
-  const shaSnippet = document.getElementById('sha256-snippet');
+  const copyTargetId = copyHashBtn ? copyHashBtn.getAttribute('data-copy-target') : null;
+  const shaSnippet = copyTargetId ? document.getElementById(copyTargetId) : document.getElementById('sha256-snippet');
 
   if (copyHashBtn && shaSnippet) {
     copyHashBtn.addEventListener('click', async () => {
-      const command = 'Get-FileHash .\\PulseClick-Setup-x64.exe -Algorithm SHA256';
+      const command = copyTargetId === 'sha256-portable'
+        ? 'Get-FileHash .\\PulseClick-Portable-x64.zip -Algorithm SHA256'
+        : 'Get-FileHash .\\PulseClick-Setup-x64.exe -Algorithm SHA256';
       try {
         if (navigator.clipboard && navigator.clipboard.writeText) {
           await navigator.clipboard.writeText(command);
