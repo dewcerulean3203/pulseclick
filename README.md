@@ -72,3 +72,4 @@ Yes. Automated clicks are dispatched through standard Windows input APIs, so you
 
 - **Website:** https://dewcerulean3203.github.io/pulseclick/
 - **Downloads & Releases:** https://github.com/dewcerulean3203/pulseclick/releases
+

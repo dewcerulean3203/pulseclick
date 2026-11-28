@@ -2,6 +2,14 @@
   'use strict';
 
   /* ========================================================================
+     Download URL Placeholders (replace once here to update all pages)
+     ======================================================================== */
+  const DOWNLOAD_LINKS = {
+    exe: '#DOWNLOAD_EXE_PLACEHOLDER',
+    zip: '#DOWNLOAD_ZIP_PLACEHOLDER',
+  };
+
+  /* ========================================================================
      Mobile Navigation Toggle
      ======================================================================== */
   const navToggle = document.getElementById('nav-toggle');
@@ -444,47 +452,29 @@
   }
 
   /* ========================================================================
-     Download Link Check (Graceful Notice When Placeholder Binary Isn't Added)
+     Download Link Wiring (Single Config + Placeholder Guard)
      ======================================================================== */
   document.querySelectorAll('[data-download-link]').forEach((link) => {
-    link.addEventListener('click', async (event) => {
-      const href = link.getAttribute('href');
-      const label = link.getAttribute('data-file-label') || 'PulseClick package';
-      if (!href) return;
+    const type = link.getAttribute('data-download-type');
+    const configured = type ? DOWNLOAD_LINKS[type] : null;
+    if (configured && !configured.startsWith('#DOWNLOAD_')) {
+      link.setAttribute('href', configured);
+    }
 
-      // On local file:// previews, fetch HEAD is blocked by browser security;
-      // show a helpful toast while letting standard link behavior proceed if file exists.
-      if (window.location.protocol === 'file:') {
+    link.addEventListener('click', (event) => {
+      const href = link.getAttribute('href') || '';
+      const label = link.getAttribute('data-file-label') || 'PulseClick package';
+
+      if (!href || href.startsWith('#DOWNLOAD_')) {
         event.preventDefault();
-        openModal('Release Binary Placeholder', [
-          `This download button is wired to ${href} (${label}).`,
-          'Place your compiled Windows release build into the ./downloads/ folder and update the SHA-256 checksum on this page before publishing.',
+        openModal('Download Link Placeholder', [
+          `Placeholder active for ${label} (${href || '#DOWNLOAD_PLACEHOLDER'}).`,
+          'Set your release URL in DOWNLOAD_LINKS at the top of app.js (or directly in the button href) to start downloads.',
         ]);
         return;
       }
 
-      event.preventDefault();
-      try {
-        const res = await fetch(href, { method: 'HEAD', cache: 'no-store' });
-        if (res.ok) {
-          const tempLink = document.createElement('a');
-          tempLink.href = href;
-          tempLink.download = label;
-          document.body.appendChild(tempLink);
-          tempLink.click();
-          document.body.removeChild(tempLink);
-          showToast(`Starting download: ${label}`);
-        } else {
-          openModal('Release Binary Not Uploaded Yet', [
-            `The file ${href} is not present on this server yet.`,
-            'Upload your Windows release build to ./downloads/ and update the SHA-256 verification hash before going live.',
-          ]);
-        }
-      } catch {
-        openModal('Release Binary Placeholder', [
-          `Could not verify ${href}. Ensure your Windows build file (${label}) has been uploaded to the ./downloads/ directory.`,
-        ]);
-      }
+      showToast(`Starting download: ${label}`);
     });
   });
 
