@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PulseClick — Free Auto Clicker for Windows 11 &amp; Windows 10 (PC)</title>
+  <meta name="description" content="Download PulseClick, a lightweight free auto clicker for Windows 11 and Windows 10 PCs and laptops. Automate mouse clicks and keyboard presses with millisecond timing and custom global hotkeys.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0b0f19">
+  <link rel="canonical" href="https://dewcerulean3203.github.io/pulseclick/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dewcerulean3203.github.io/pulseclick/">
+  <meta property="og:site_name" content="PulseClick">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="PulseClick — Free Auto Clicker for Windows 11 &amp; Windows 10">
+  <meta property="og:description" content="Precision automatic mouse clicker and auto key presser for Windows PC and laptop users. Lightweight installer and portable .exe editions with global hotkeys.">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PulseClick — Free Auto Clicker for Windows 11 &amp; Windows 10">
+  <meta name="twitter:description" content="Fast, lightweight free auto clicker for Windows PC &amp; laptops. Millisecond intervals, mouse &amp; keyboard modes, and instant hotkey control.">
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2338bdf8'/%3E%3Cstop offset='100%25' stop-color='%236366f1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230b0f19'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='url(%23g)' stroke-width='3' opacity='0.45'/%3E%3Cpath d='M23 17l24 14-11 4-5 11z' fill='url(%23g)'/%3E%3C/svg%3E">
+
+  <link rel="stylesheet" href="./styles.css">
+
+  <!-- Structured Data: SoftwareApplication + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "PulseClick",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Windows 11, Windows 10 (64-bit)",
+        "softwareVersion": "1.0.0",
+        "url": "https://dewcerulean3203.github.io/pulseclick/",
+        "downloadUrl": "https://dewcerulean3203.github.io/pulseclick/downloads/PulseClick-Setup-x64.exe",
+        "description": "PulseClick is a free, lightweight auto clicker and keyboard auto presser built specifically for Windows 11 and Windows 10 PCs and laptops.",
+        "featureList": [
+          "Configurable millisecond click intervals down to 1 ms",
+          "Left, Right, and Middle automatic mouse clicker modes",
+          "Built-in auto key presser for Windows PC keyboards",
+          "Single, Double, and Hold click actions",
+          "Dynamic cursor tracking or fixed X/Y screen coordinates",
+          "Custom global start and stop hotkeys",
+          "Installer (.exe) and standalone portable (.zip) editions"
+        ],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does PulseClick work as an auto clicker for Windows 11 and Windows 10?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. PulseClick is built natively for 64-bit Windows 11 and Windows 10 systems. It uses standard Windows desktop APIs so it runs cleanly on modern desktop PCs and laptops without extra runtime frameworks."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Should I download the Windows installer or the portable autoclicker exe?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Choose the standard Windows Installer (.exe) if you want Start Menu shortcuts and standard removal through Windows Settings. Choose the Portable (.zip) edition if you want to extract and run the standalone autoclicker exe from any folder or USB drive without modifying system directories."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can PulseClick work as an auto key presser for PC keyboards as well as a mouse clicker?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Alongside automatic mouse clicking (Left, Right, and Middle buttons), PulseClick includes a dedicated Key Presser tab that automates repeated keyboard inputs on your PC with configurable intervals and repeat limits."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does PulseClick work smoothly on a Windows laptop with a touchpad?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. PulseClick operates as a lightweight auto clicker for laptops regardless of whether you use a built-in touchpad, trackpoint, or external USB or Bluetooth mouse. You can start and stop it entirely from your keyboard hotkey."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How fast can I set the click interval in PulseClick?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "PulseClick lets you configure click intervals in hours, minutes, seconds, and milliseconds down to 1 ms. Actual throughput depends on the target application's input polling rate and your PC's CPU scheduling, so starting around 10 ms to 50 ms is recommended for smooth responsiveness."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I stop automatic clicking quickly if my mouse cursor is busy?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "PulseClick listens for a global keyboard hotkey (default F6, fully customizable) that works even when another app or full-screen window has focus. Pressing your hotkey stops clicking immediately without needing to move your cursor back to the PulseClick window."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I safely uninstall PulseClick from my Windows PC?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "If you installed PulseClick with the Windows .exe installer, open Windows Settings, go to Apps > Installed apps, select PulseClick, and choose Uninstall. If you use the Portable .zip edition, simply close the app and delete its extracted folder."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Glassmorphic Navbar -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="PulseClick Home">
+        <svg class="brand-icon" width="28" height="28" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="nav-brand-grad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#38bdf8"/>
+              <stop offset="100%" stop-color="#6366f1"/>
+            </linearGradient>
+          </defs>
+          <rect width="64" height="64" rx="16" fill="#111827" stroke="rgba(148,163,184,0.22)" stroke-width="2"/>
+          <circle cx="32" cy="32" r="20" stroke="url(#nav-brand-grad)" stroke-width="2.5" stroke-opacity="0.45"/>
+          <path d="M23 17L47 31L36 35L31 46L23 17Z" fill="url(#nav-brand-grad)"/>
+        </svg>
+        <span class="brand-name">PulseClick</span>
+        <span class="brand-tag">Windows</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#download">Download &amp; Specs</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#download" class="btn btn-primary btn-sm">Download Free</a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="pill-row" aria-label="Platform compatibility">
+            <span class="pill pill-accent">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3 4.5L11 3.4V11.5H3V4.5ZM12 3.2L21 2V11.5H12V3.2ZM3 12.5H11V20.6L3 19.5V12.5ZM12 12.5H21V22L12 20.8V12.5Z"/>
+              </svg>
+              Windows 11 &amp; Windows 10 (64-bit)
+            </span>
+            <span class="pill">Free Utility</span>
+            <span class="pill">Installer &amp; Portable .exe</span>
+          </div>
+
+          <h1 id="hero-heading">Free Auto Clicker for Windows 11 &amp; Windows 10</h1>
+
+          <p class="hero-lead">
+            <strong>PulseClick</strong> is a clean, high-precision automatic mouse clicker and auto key presser for PC and laptop users. Set custom millisecond click intervals, pick cursor tracking or fixed screen coordinates, and toggle automation instantly with a global hotkey.
+          </p>
+
+          <div class="hero-cta-group">
+            <a
+              href="./downloads/PulseClick-Setup-x64.exe"
+              download="PulseClick-Setup-x64.exe"
+              class="btn btn-primary btn-lg"
+              data-download-link
+              data-file-label="PulseClick-Setup-x64.exe"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              Download for Windows (.exe)
+            </a>
+            <a
+              href="./downloads/PulseClick-Portable-x64.zip"
+              download="PulseClick-Portable-x64.zip"
+              class="btn btn-secondary btn-lg"
+              data-download-link
+              data-file-label="PulseClick-Portable-x64.zip"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                <line x1="12" y1="22.08" x2="12" y2="12"/>
+              </svg>
+              Portable .zip
+            </a>
+          </div>
+
+          <ul class="hero-meta" aria-label="Build details">
+            <li>Version 1.0.0</li>
+            <li>Windows x64 native</li>
+            <li>No sign-up required</li>
+            <li><a href="#verify-hash" class="inline-link">Verify SHA-256</a></li>
+          </ul>
+        </div>
+
+        <!-- Interactive Windows 11 Fluent PulseClick UI Mockup & Live Simulator -->
+        <div class="hero-showcase">
+          <div class="win-window" role="region" aria-label="Interactive PulseClick Windows utility preview">
+            <div class="win-titlebar">
+              <div class="win-title">
+                <span class="win-status-dot" id="sim-status-dot" aria-hidden="true"></span>
+                <span>PulseClick v1.0.0</span>
+                <span class="win-badge" id="sim-status-label">Idle</span>
+              </div>
+              <div class="win-controls" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+
+            <div class="win-body">
+              <!-- Mode Tabs -->
+              <div class="mode-tabs" role="tablist" aria-label="Automation mode">
+                <button
+                  type="button"
+                  class="mode-tab is-active"
+                  role="tab"
+                  id="tab-mouse"
+                  aria-selected="true"
+                  aria-controls="panel-mouse"
+                  data-mode="mouse"
+                >
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="6" y="3" width="12" height="18" rx="6"/>
+                    <line x1="12" y1="7" x2="12" y2="11"/>
+                  </svg>
+                  Mouse Clicker
+                </button>
+                <button
+                  type="button"
+                  class="mode-tab"
+                  role="tab"
+                  id="tab-keyboard"
+                  aria-selected="false"
+                  aria-controls="panel-keyboard"
+                  data-mode="keyboard"
+                >
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="2" y="5" width="20" height="14" rx="2"/>
+                    <line x1="6" y1="9" x2="6.01" y2="9"/>
+                    <line x1="10" y1="9" x2="10.01" y2="9"/>
+                    <line x1="14" y1="9" x2="14.01" y2="9"/>
+                    <line x1="18" y1="9" x2="18.01" y2="9"/>
+                    <line x1="7" y1="15" x2="17" y2="15"/>
+                  </svg>
+                  Key Presser
+                </button>
+              </div>
+
+              <!-- Interval Controls -->
+              <div class="sim-card">
+                <div class="sim-row-head">
+                  <label for="sim-interval" class="sim-label">Click Interval (ms)</label>
+                  <div class="preset-chips" role="group" aria-label="Interval presets">
+                    <button type="button" class="chip" data-preset="10">10 ms</button>
+                    <button type="button" class="chip is-active" data-preset="50">50 ms</button>
+                    <button type="button" class="chip" data-preset="100">100 ms</button>
+                    <button type="button" class="chip" data-preset="250">250 ms</button>
+                  </div>
+                </div>
+                <div class="interval-input-row">
+                  <input
+                    type="number"
+                    id="sim-interval"
+                    class="sim-input mono"
+                    min="1"
+                    max="10000"
+                    step="1"
+                    value="50"
+                    aria-describedby="sim-rate-hint"
+                  >
+                  <span class="input-unit">ms</span>
+                  <span class="sim-rate-hint mono" id="sim-rate-hint">Target: 20.0 CPS</span>
+                </div>
+              </div>
+
+              <!-- Mouse Specific Panel -->
+              <div id="panel-mouse" role="tabpanel" aria-labelledby="tab-mouse" class="sim-panel">
+                <div class="sim-grid-2">
+                  <div class="sim-field">
+                    <label for="sim-button" class="sim-label">Mouse Button</label>
+                    <select id="sim-button" class="sim-select">
+                      <option value="Left">Left Click</option>
+                      <option value="Right">Right Click</option>
+                      <option value="Middle">Middle Click</option>
+                    </select>
+                  </div>
+                  <div class="sim-field">
+                    <label for="sim-click-type" class="sim-label">Click Type</label>
+                    <select id="sim-click-type" class="sim-select">
+                      <option value="Single">Single</option>
+                      <option value="Double">Double</option>
+                      <option value="Hold">Hold</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Keyboard Specific Panel -->
+              <div id="panel-keyboard" role="tabpanel" aria-labelledby="tab-keyboard" class="sim-panel" hidden>
+                <div class="sim-grid-2">
+                  <div class="sim-field">
+                    <label for="sim-key" class="sim-label">Target Key</label>
+                    <select id="sim-key" class="sim-select mono">
+                      <option value="Space">Space</option>
+                      <option value="Enter">Enter</option>
+                      <option value="E">Key E</option>
+                      <option value="F">Key F</option>
+                      <option value="W">Key W</option>
+                      <option value="Tab">Tab</option>
+                    </select>
+                  </div>
+                  <div class="sim-field">
+                    <label for="sim-key-mode" class="sim-label">Press Mode</label>
+                    <select id="sim-key-mode" class="sim-select">
+                      <option value="Tap">Repeated Tap</option>
+                      <option value="Hold">Hold Down</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Repeat & Cursor Options -->
+              <div class="sim-grid-2">
+                <div class="sim-field">
+                  <label for="sim-repeat-mode" class="sim-label">Repeat Mode</label>
+                  <select id="sim-repeat-mode" class="sim-select">
+                    <option value="until-stopped">Until Stopped</option>
+                    <option value="fixed">Fixed Count</option>
+                  </select>
+                </div>
+                <div class="sim-field" id="sim-count-wrap" hidden>
+                  <label for="sim-repeat-count" class="sim-label">Stop After</label>
+                  <input type="number" id="sim-repeat-count" class="sim-input mono" min="1" max="5000" value="50">
+                </div>
+                <div class="sim-field" id="sim-location-wrap">
+                  <label for="sim-location" class="sim-label">Cursor Position</label>
+                  <select id="sim-location" class="sim-select">
+                    <option value="cursor">Current Cursor</option>
+                    <option value="fixed">Fixed (X: 960, Y: 540)</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Action Bar & Hotkey -->
+              <div class="sim-actions">
+                <button type="button" class="btn btn-primary sim-toggle-btn" id="sim-toggle-btn">
+                  Start Preview (<span class="sim-hotkey-text">F6</span>)
+                </button>
+                <button type="button" class="btn btn-ghost" id="sim-hotkey-btn" title="Change preview hotkey">
+                  Hotkey: <kbd class="mono sim-hotkey-text">F6</kbd>
+                </button>
+                <button type="button" class="btn btn-ghost" id="sim-reset-btn" aria-label="Reset counter">
+                  Reset
+                </button>
+              </div>
+
+              <!-- Live Interactive Click Speed & Interval Test Target -->
+              <div class="test-pad-wrap">
+                <button type="button" class="test-pad" id="sim-test-pad" aria-describedby="sim-pad-caption">
+                  <span class="test-pad-ring" id="sim-pulse-ring" aria-hidden="true"></span>
+                  <span class="test-pad-title" id="sim-pad-title">Click here manually or press Start Preview</span>
+                  <span class="test-pad-sub mono" id="sim-pad-last">Ready · Left · Single</span>
+                </button>
+                <div class="test-metrics" aria-live="polite">
+                  <div class="metric-box">
+                    <span class="metric-label">Total Hits</span>
+                    <span class="metric-value mono" id="sim-count-val">0</span>
+                  </div>
+                  <div class="metric-box">
+                    <span class="metric-label">Live Rate</span>
+                    <span class="metric-value mono" id="sim-cps-val">0.0 CPS</span>
+                  </div>
+                  <div class="metric-box">
+                    <span class="metric-label">Elapsed</span>
+                    <span class="metric-value mono" id="sim-time-val">0.0s</span>
+                  </div>
+                </div>
+                <p class="sim-footnote" id="sim-pad-caption">
+                  Interactive browser simulator: test manual click speed (CPS) or preview interval timing. Desktop Windows builds use native high-resolution timers unaffected by browser tab throttling.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Bento Grid -->
+    <section class="section" id="features" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Core Capabilities</span>
+          <h2 id="features-heading">Built as a Fast, Reliable Auto Clicker for PC</h2>
+          <p class="section-subtitle">
+            Whether you need an automatic mouse clicker for repetitive desktop tasks or a responsive auto click keyboard PC workflow, PulseClick focuses on speed, clarity, and low resource usage.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="13" r="8"/>
+                <path d="M12 9v4l2.5 2.5"/>
+                <path d="M9 2h6"/>
+              </svg>
+            </div>
+            <h3>High-Precision Click Intervals</h3>
+            <p>
+              Dial in delays using hours, minutes, seconds, or milliseconds down to 1 ms. Engineered as a fast auto clicker for Windows with steady pacing and optional repeat limits.
+            </p>
+          </article>
+
+          <article class="bento-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="6" width="20" height="12" rx="2"/>
+                <path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M8 14h8"/>
+              </svg>
+            </div>
+            <h3>Mouse &amp; Keyboard Auto Presser</h3>
+            <p>
+              Switch seamlessly between Left, Right, or Middle auto mouse clicker automation and a built-in auto key presser for PC keyboards—all inside one uncluttered window.
+            </p>
+          </article>
+
+          <article class="bento-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 9l10 4-4.5 1.8L12.7 19 9 9z"/>
+                <path d="M4.5 4.5l2 2"/>
+                <path d="M12 3v2"/>
+                <path d="M3 12h2"/>
+              </svg>
+            </div>
+            <h3>Single, Double &amp; Hold Click Modes</h3>
+            <p>
+              Automate crisp single clicks, rapid double clicks, or continuous click-and-hold actions without wearing down your mouse switches or straining your wrist during long sessions.
+            </p>
+          </article>
+
+          <article class="bento-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="8"/>
+                <line x1="12" y1="2" x2="12" y2="6"/>
+                <line x1="12" y1="18" x2="12" y2="22"/>
+                <line x1="2" y1="12" x2="6" y2="12"/>
+                <line x1="18" y1="12" x2="22" y2="12"/>
+              </svg>
+            </div>
+            <h3>Dynamic Cursor or Fixed Coordinates</h3>
+            <p>
+              Click wherever your pointer moves in real time, or pick exact screen <code>(X, Y)</code> coordinates so automated clicks stay locked to a specific button or window area.
+            </p>
+          </article>
+
+          <article class="bento-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="5" width="18" height="14" rx="3"/>
+                <path d="M8 15V9h3.5"/>
+                <path d="M8 12h2.5"/>
+                <path d="M14.5 9a2 2 0 0 1 0 6h-1V9h1z"/>
+              </svg>
+            </div>
+            <h3>Custom Global Hotkeys</h3>
+            <p>
+              Bind any function key or shortcut combination to start and stop immediately across full-screen and windowed applications, keeping manual override one keystroke away.
+            </p>
+          </article>
+
+          <article class="bento-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="12" rx="2"/>
+                <path d="M2 20h20"/>
+              </svg>
+            </div>
+            <h3>Lightweight Native Windows App</h3>
+            <p>
+              Designed for minimal CPU and RAM overhead on gaming desktops and battery-powered Windows laptops. Run via standard setup or the standalone portable <code>autoclicker.exe</code>.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works (Structured for Featured Snippets) -->
+    <section class="section section-alt" id="how-it-works" aria-labelledby="how-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Quick Start Guide</span>
+          <h2 id="how-heading">How to Download &amp; Use Auto Clicker on Windows PC</h2>
+          <p class="section-subtitle">
+            Get started in under a minute on Windows 11 or Windows 10—no account creation, bundled toolbars, or background services required.
+          </p>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <div class="step-number mono" aria-hidden="true">01</div>
+            <h3>Download &amp; Install Auto Clicker</h3>
+            <p>
+              Complete your auto clicker download for PC by choosing either the Windows Installer (<code>.exe</code>) for Start Menu integration or the Portable (<code>.zip</code>) package to launch directly without installation.
+            </p>
+          </li>
+
+          <li class="step-card">
+            <div class="step-number mono" aria-hidden="true">02</div>
+            <h3>Set Interval, Input &amp; Hotkey</h3>
+            <p>
+              Enter your click interval in milliseconds, choose Mouse Clicker or Key Presser mode, select current cursor or fixed coordinates, and confirm your start/stop hotkey (default <kbd class="mono">F6</kbd>).
+            </p>
+          </li>
+
+          <li class="step-card">
+            <div class="step-number mono" aria-hidden="true">03</div>
+            <h3>Press Hotkey to Start or Stop</h3>
+            <p>
+              Switch to your target desktop window or game and press your hotkey once to begin automated clicking. Press the same hotkey again at any moment to stop immediately.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Download Options & System Requirements -->
+    <section class="section" id="download" aria-labelledby="download-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Windows Releases</span>
+          <h2 id="download-heading">Download Auto Clicker for Windows 11 &amp; 10</h2>
+          <p class="section-subtitle">
+            Pick the edition that fits your PC or laptop setup. Both packages deliver the exact same PulseClick utility with zero adware or feature locks.
+          </p>
+        </div>
+
+        <div class="download-grid">
+          <article class="download-card download-card-primary">
+            <div class="download-card-head">
+              <div>
+                <span class="badge-recommended">Recommended</span>
+                <h3>Windows Installer (.exe)</h3>
+              </div>
+              <span class="mono version-pill">v1.0.0 · x64</span>
+            </div>
+            <p class="download-desc">
+              Best for regular desktop and laptop use on Windows 11 and Windows 10. Adds a Start Menu shortcut and clean removal through Windows Settings.
+            </p>
+            <ul class="check-list">
+              <li>Guided one-click Windows installation</li>
+              <li>Clean uninstaller registered in Windows Settings</li>
+              <li>Stores user hotkey presets locally in AppData</li>
+            </ul>
+            <a
+              href="./downloads/PulseClick-Setup-x64.exe"
+              download="PulseClick-Setup-x64.exe"
+              class="btn btn-primary btn-full"
+              data-download-link
+              data-file-label="PulseClick-Setup-x64.exe"
+            >
+              Download PulseClick-Setup-x64.exe
+            </a>
+          </article>
+
+          <article class="download-card">
+            <div class="download-card-head">
+              <div>
+                <span class="badge-neutral">No Install Needed</span>
+                <h3>Portable Edition (.zip)</h3>
+              </div>
+              <span class="mono version-pill">v1.0.0 · x64</span>
+            </div>
+            <p class="download-desc">
+              Extract anywhere and run the standalone <code>autoclicker.exe</code> directly. Ideal for USB drives, quick testing, or keeping a minimal footprint.
+            </p>
+            <ul class="check-list">
+              <li>Zero system directory or installer changes</li>
+              <li>Self-contained folder—delete to remove completely</li>
+              <li>Same mouse clicker and key presser features</li>
+            </ul>
+            <a
+              href="./downloads/PulseClick-Portable-x64.zip"
+              download="PulseClick-Portable-x64.zip"
+              class="btn btn-secondary btn-full"
+              data-download-link
+              data-file-label="PulseClick-Portable-x64.zip"
+            >
+              Download PulseClick-Portable-x64.zip
+            </a>
+          </article>
+        </div>
+
+        <!-- SHA-256 Verification Box -->
+        <div class="verify-box" id="verify-hash">
+          <div class="verify-head">
+            <div>
+              <h3>Verify Download Integrity (SHA-256)</h3>
+              <p>Before running any executable on Windows, compare its cryptographic SHA-256 checksum in PowerShell.</p>
+            </div>
+            <button type="button" class="btn btn-ghost btn-sm" id="copy-hash-btn" data-copy-target="sha256-snippet">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+              <span id="copy-hash-label">Copy PowerShell Check</span>
+            </button>
+          </div>
+          <pre class="code-block mono" id="sha256-snippet"><code># Run in Windows PowerShell to verify your downloaded file:
+Get-FileHash .\PulseClick-Setup-x64.exe -Algorithm SHA256
+# Expected Installer SHA-256:  [PENDING_RELEASE_BUILD_SHA256_CHECKSUM]
+# Expected Portable  SHA-256:  [PENDING_RELEASE_BUILD_SHA256_CHECKSUM]</code></pre>
+        </div>
+
+        <!-- Technical Specifications Table -->
+        <div class="specs-card">
+          <h3>System Requirements &amp; Technical Specifications</h3>
+          <div class="table-wrap">
+            <table class="specs-table">
+              <tbody>
+                <tr>
+                  <th scope="row">Supported Operating Systems</th>
+                  <td>Windows 11 (64-bit), Windows 10 (64-bit, version 1903 or later)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Architecture</th>
+                  <td>x64 (Desktop PCs &amp; Windows Laptops)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Package Formats</th>
+                  <td>Windows Installer (<code>PulseClick-Setup-x64.exe</code>) &amp; Portable Archive (<code>PulseClick-Portable-x64.zip</code>)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Automation Modes</th>
+                  <td>Automatic Mouse Clicker (Left / Right / Middle · Single / Double / Hold) &amp; PC Auto Key Presser</td>
+                </tr>
+                <tr>
+                  <th scope="row">Interval Granularity</th>
+                  <td>Hours, minutes, seconds, and milliseconds (configurable down to 1 ms)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Targeting Options</th>
+                  <td>Current cursor location or fixed screen <code>(X, Y)</code> coordinates</td>
+                </tr>
+                <tr>
+                  <th scope="row">Hotkey Control</th>
+                  <td>Global customizable start/stop shortcut (default <kbd class="mono">F6</kbd>)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Network &amp; Account</th>
+                  <td>Works 100% offline after download; no account or telemetry required</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section section-alt" id="faq" aria-labelledby="faq-heading">
+      <div class="container container-narrow">
+        <div class="section-header">
+          <span class="eyebrow">Support &amp; Answers</span>
+          <h2 id="faq-heading">Frequently Asked Questions</h2>
+          <p class="section-subtitle">
+            Straightforward answers about running PulseClick on Windows 11, Windows 10, desktop PCs, and laptops.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-a1" id="faq-q1">
+                <span>Does PulseClick work as an auto clicker for Windows 11 and Windows 10?</span>
+                <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"/>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-a1" role="region" aria-labelledby="faq-q1" hidden>
+              <p>
+                Yes. PulseClick is built natively for 64-bit Windows 11 and Windows 10 systems. It uses standard Windows desktop APIs so it runs cleanly on modern desktop PCs and laptops without extra runtime frameworks.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">
+                <span>Should I download the Windows installer or the portable autoclicker exe?</span>
+                <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"/>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-a2" role="region" aria-labelledby="faq-q2" hidden>
+              <p>
+                Choose the standard Windows Installer (<code>.exe</code>) if you want Start Menu shortcuts and standard removal through Windows Settings. Choose the Portable (<code>.zip</code>) edition if you want to extract and run the standalone autoclicker exe from any folder or USB drive without modifying system directories.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">
+                <span>Can PulseClick work as an auto key presser for PC keyboards as well as a mouse clicker?</span>
+                <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"/>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-a3" role="region" aria-labelledby="faq-q3" hidden>
+              <p>
+                Yes. Alongside automatic mouse clicking (Left, Right, and Middle buttons), PulseClick includes a dedicated Key Presser tab that automates repeated keyboard inputs on your PC with configurable intervals and repeat limits.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">
+                <span>Does PulseClick work smoothly on a Windows laptop with a touchpad?</span>
+                <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"/>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-a4" role="region" aria-labelledby="faq-q4" hidden>
+              <p>
+                Yes. PulseClick operates as a lightweight auto clicker for laptops regardless of whether you use a built-in touchpad, trackpoint, or external USB or Bluetooth mouse. You can start and stop it entirely from your keyboard hotkey.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">
+                <span>How fast can I set the click interval in PulseClick?</span>
+                <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"/>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-a5" role="region" aria-labelledby="faq-q5" hidden>
+              <p>
+                PulseClick lets you configure click intervals in hours, minutes, seconds, and milliseconds down to 1 ms. Actual throughput depends on the target application's input polling rate and your PC's CPU scheduling, so starting around 10 ms to 50 ms is recommended for smooth responsiveness.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-a6" id="faq-q6">
+                <span>How do I stop automatic clicking quickly if my mouse cursor is busy?</span>
+                <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"/>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-a6" role="region" aria-labelledby="faq-q6" hidden>
+              <p>
+                PulseClick listens for a global keyboard hotkey (default <kbd class="mono">F6</kbd>, fully customizable) that works even when another app or full-screen window has focus. Pressing your hotkey stops clicking immediately without needing to move your cursor back to the PulseClick window.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-a7" id="faq-q7">
+                <span>How do I safely uninstall PulseClick from my Windows PC?</span>
+                <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"/>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-a7" role="region" aria-labelledby="faq-q7" hidden>
+              <p>
+                If you installed PulseClick with the Windows <code>.exe</code> installer, open Windows Settings, go to <strong>Apps &gt; Installed apps</strong>, select PulseClick, and choose Uninstall. If you use the Portable <code>.zip</code> edition, simply close the app and delete its extracted folder.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Clean Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <svg class="brand-icon" width="24" height="24" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect width="64" height="64" rx="16" fill="#111827" stroke="rgba(148,163,184,0.22)" stroke-width="2"/>
+            <path d="M23 17L47 31L36 35L31 46L23 17Z" fill="#38bdf8"/>
+          </svg>
+          <span class="brand-name">PulseClick</span>
+        </a>
+        <p class="footer-note">
+          Independent desktop automation utility for Windows 11 and Windows 10 PCs and laptops. Use responsibly and in accordance with the terms of the applications you automate.
+        </p>
+      </div>
+
+      <div class="footer-links-group">
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a href="#features">Features</a>
+          <a href="#how-it-works">How It Works</a>
+          <a href="#download">Download</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <div class="footer-col">
+          <h4>Information</h4>
+          <a href="#verify-hash">SHA-256 Verification</a>
+          <a href="#legal-privacy" data-info-modal="privacy">Privacy Policy</a>
+          <a href="#legal-terms" data-info-modal="terms">Terms of Use</a>
+          <a href="#legal-contact" data-info-modal="contact">Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 PulseClick. All rights reserved.</p>
+      <p class="mono">Windows 11 / Windows 10 (64-bit)</p>
+    </div>
+  </footer>
+
+  <!-- Notice Modal (Placeholder Build / Info) -->
+  <div class="modal-backdrop" id="notice-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="modal-title">Build Package Placeholder</h3>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close dialog">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-body">
+        <p>The release binary has not been placed in the local <code>./downloads/</code> directory yet.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary btn-sm" id="modal-ok">Got it</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
