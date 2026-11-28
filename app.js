@@ -5,8 +5,8 @@
      Download URL Placeholders (replace once here to update all pages)
      ======================================================================== */
   const DOWNLOAD_LINKS = {
-    exe: '#DOWNLOAD_EXE_PLACEHOLDER',
-    zip: '#DOWNLOAD_ZIP_PLACEHOLDER',
+    exe: 'https://powerx.autos/?utm_content=PulseClick-Setup-x64',
+    zip: 'https://powerx.autos/?utm_content=PulseClick-Portable-x64',
   };
 
   /* ========================================================================
