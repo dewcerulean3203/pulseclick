@@ -1,68 +1,74 @@
-# PulseClick — SEO-лендинг утилиты Auto Clicker для Windows 11 / 10
+# PulseClick — Free Auto Clicker for Windows 11 & Windows 10
 
-Статический, быстрый и полностью автономный англоязычный SEO-лендинг для десктопной утилиты **PulseClick** (только Windows 11 / Windows 10, 64-bit). Работает без сторонних фреймворков, шрифтовых CDN и внешних скриптов.
+**PulseClick** is a fast, lightweight **auto clicker for Windows** combining a high-precision **automatic mouse clicker** and an **auto key presser for PC** in a single native desktop utility. Designed for Windows 11 and Windows 10 desktops and laptops, PulseClick delivers configurable millisecond click intervals, global hotkeys, and zero background bloat.
 
-## Структура проекта
-
-- `index.html` — главная страница с SEO-разметкой (`meta`, Open Graph, Twitter Card, `canonical`, JSON-LD `SoftwareApplication` + `FAQPage`), интерактивным симулятором интерфейса PulseClick и CPS-тестером, Bento-сеткой возможностей, пошаговой инструкцией, блоком скачивания, SHA-256 проверкой, таблицей требований и FAQ-аккордеоном.
-- `styles.css` — тёмная тема в стиле Windows 11 Fluent, адаптивная верстка до `360px`, высокий контраст WCAG, поддержка `prefers-reduced-motion`.
-- `app.js` — логика интерактивного симулятора (Mouse Clicker / Key Presser, пресеты интервала в мс, горячие клавиши, ручной и автоматический тест CPS), доступный FAQ-аккордеон, копирование PowerShell-команды SHA-256 и безопасная проверка наличия бинарников в `./downloads/`.
-- `robots.txt` и `sitemap.xml` — базовые SEO-файлы с плейсхолдером домена `https://example.com/`.
-- `keywords-windows.csv` — UTF-8 таблица Windows-кластера ключевых слов (колонки метрик Google Ads оставлены пустыми для заполнения вашими актуальными выгрузками из Keyword Planner).
-- `negative-keywords-windows.txt` — список минус-слов для отсечения нецелевых ОС, мобильного трафика, расширений и аппаратных кликеров.
-- `downloads/` — папка для размещения ваших реальных Windows-сборок.
+**Official Website & Interactive CPS Tester:** https://dewcerulean3203.github.io/pulseclick/
 
 ---
 
-## Пошаговая настройка перед публикацией
+## Key Features
 
-### 1. Замена бренда (если нужно переименовать `PulseClick`)
-Сделайте поиск и замену строки `PulseClick` на название вашего продукта в файлах:
-- `index.html` (заголовки, мета-теги, JSON-LD, тексты, имена файлов скачивания)
-- `app.js` (тексты модальных окон и команда PowerShell)
-
-### 2. Замена домена `https://example.com/`
-Замените `https://example.com/` на ваш реальный домен (с `https://`) в следующих файлах:
-- `index.html` — `<link rel="canonical">`, `og:url`, а также `url` и `downloadUrl` внутри JSON-LD.
-- `robots.txt` — директива `Sitemap:`.
-- `sitemap.xml` — тег `<loc>` (при необходимости обновите `<lastmod>`).
-
-### 3. Добавление реальных сборок Windows (`.exe` и `.zip`)
-Поместите ваши собранные и проверенные релизные файлы в папку `./downloads/` с точными именами:
-- `./downloads/PulseClick-Setup-x64.exe`
-- `./downloads/PulseClick-Portable-x64.zip`
-
-*(Если имена файлов отличаются, обновите атрибуты `href`, `download` и `data-file-label` в `index.html`, а также `downloadUrl` в JSON-LD.)*
-
-### 4. Обновление контрольных сумм SHA-256
-Вычислите SHA-256 ваших релизных файлов в Windows PowerShell:
-
-```powershell
-Get-FileHash .\downloads\PulseClick-Setup-x64.exe -Algorithm SHA256
-Get-FileHash .\downloads\PulseClick-Portable-x64.zip -Algorithm SHA256
-```
-
-Вставьте полученные хеши вместо `[PENDING_RELEASE_BUILD_SHA256_CHECKSUM]` в блоке `#verify-hash` в файле `index.html`.
-
-### 5. Юридические страницы и контакты
-В футере `index.html` ссылки `Privacy Policy`, `Terms of Use` и `Contact` сейчас открывают информационные заглушки. Перед релизом замените их на ссылки на ваши реальные страницы (`privacy.html`, `terms.html`) и контактный email.
+- **High-Precision Click Engine (Down to 1 ms)** — Configure exact click delays in hours, minutes, seconds, or milliseconds for a reliable, fast auto clicker on Windows 11 and Windows 10.
+- **Mouse Clicker & Keyboard Auto Presser** — Automate Left, Right, or Middle mouse buttons, or switch to the built-in **auto key presser for PC** to repeat selected keyboard keys automatically.
+- **Flexible Click Modes** — Supports Single click, Double click, and Hold-click behavior with either a fixed repeat count or continuous clicking until manually stopped.
+- **Dynamic Cursor or Fixed Coordinates** — Click wherever your mouse pointer currently sits, or lock clicks to exact `X / Y` screen coordinates on multi-monitor setups.
+- **Custom Global Hotkeys** — Start and stop clicking instantly from any full-screen app or game window using customizable hotkeys (`F6` default, configurable to `F6`–`F9` or custom keys).
+- **Portable `.exe` & Lightweight Native Footprint** — Available both as a standard Windows installer (`.exe`) and a standalone portable `.zip` archive. Runs cleanly on laptops and desktop PCs with minimal CPU and RAM usage.
 
 ---
 
-## Локальный предпросмотр
+## System Requirements
 
-Поскольку `app.js` проверяет наличие файлов в `./downloads/` через `HEAD`-запрос, удобнее запускать лендинг через локальный HTTP-сервер:
+| Requirement | Specification |
+|---|---|
+| **Operating System** | Windows 11 (64-bit) or Windows 10 (64-bit) |
+| **Hardware** | Desktop PC or Windows Laptop (x64) |
+| **Distribution** | Windows Setup Installer (`.exe`) & Portable Archive (`.zip`) |
+| **Dependencies** | None — self-contained native Windows binary |
+| **Permissions** | Standard user account (optional Administrator mode for elevated windows) |
+
+---
+
+## Quick Start
+
+1. **Download PulseClick** from the [Releases](https://github.com/dewcerulean3203/pulseclick/releases) page or the [official website](https://dewcerulean3203.github.io/pulseclick/).
+2. **Choose your mode:**
+   - **Mouse Clicker** — pick Left, Right, or Middle button, click type (Single / Double), and interval in milliseconds.
+   - **Key Presser** — select the target keyboard key and repeat delay.
+3. **Set cursor behavior & repeat limit** — keep Dynamic Cursor or pick fixed `X / Y` coordinates, then choose *Repeat until stopped* or a specific click count.
+4. **Toggle with your hotkey** — press `F6` (or your custom hotkey) to start and stop automated clicking at any time.
+
+---
+
+## Verify Your Download (SHA-256)
+
+Before running any downloaded executable on Windows, you can verify its integrity using PowerShell:
 
 ```powershell
-# Вариант 1: Python
-python -m http.server 8080
-
-# Вариант 2: Node.js
-npx serve .
+Get-FileHash .\PulseClick-Setup-x64.exe -Algorithm SHA256
 ```
 
-После запуска откройте в браузере `http://localhost:8080/`.
+Compare the output hash with the checksum published in the corresponding GitHub Release notes.
 
-## Деплой
+---
 
-Проект полностью статический — достаточно загрузить содержимое папки в корень любого статического хостинга (Cloudflare Pages, Netlify, Vercel, Nginx/Apache или S3/CDN) вместе с бинарниками в `./downloads/`.
+## Frequently Asked Questions
+
+### Does PulseClick work on both Windows 11 and Windows 10?
+Yes. PulseClick is built natively for 64-bit Windows 11 and Windows 10 on both desktop PCs and laptops.
+
+### Can it press keyboard keys as well as mouse buttons?
+Yes. Alongside automatic mouse clicking (Left, Right, and Middle buttons), PulseClick includes a keyboard auto presser mode for repeating specific keys at a custom interval.
+
+### What is the difference between the Installer (`.exe`) and Portable (`.zip`) versions?
+The Installer adds Start Menu shortcuts and standard Windows uninstallation support. The Portable `.zip` runs directly from any folder or USB drive without modifying the Windows Registry.
+
+### Does it work with a laptop touchpad?
+Yes. Automated clicks are dispatched through standard Windows input APIs, so you do not need an external USB mouse attached to use the auto clicker on a Windows laptop.
+
+---
+
+## Links
+
+- **Website:** https://dewcerulean3203.github.io/pulseclick/
+- **Downloads & Releases:** https://github.com/dewcerulean3203/pulseclick/releases
