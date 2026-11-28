@@ -205,6 +205,203 @@ select {
 }
 
 /* ==========================================================================
+   FOMO Top Announcement Bar & USP Accent Styles
+   ========================================================================== */
+.announce-bar {
+  background: linear-gradient(90deg, rgba(56, 189, 248, 0.14) 0%, rgba(99, 102, 241, 0.18) 50%, rgba(56, 189, 248, 0.14) 100%);
+  border-bottom: 1px solid rgba(56, 189, 248, 0.28);
+  padding: 9px 0;
+  font-size: 0.84rem;
+}
+
+.announce-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  text-align: center;
+}
+
+.announce-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  background: rgba(52, 211, 153, 0.16);
+  color: #6ee7b7;
+  border: 1px solid rgba(52, 211, 153, 0.42);
+}
+
+.announce-text {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+.announce-text strong {
+  color: var(--text);
+}
+
+.announce-link {
+  font-weight: 700;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.announce-link:hover {
+  color: #7dd3fc;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.pill-fomo {
+  color: #6ee7b7;
+  background: rgba(52, 211, 153, 0.12);
+  border-color: rgba(52, 211, 153, 0.36);
+}
+
+.text-gradient {
+  background: var(--accent-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero-fomo-note {
+  margin: 0 0 18px;
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  background: rgba(52, 211, 153, 0.08);
+  border: 1px solid rgba(52, 211, 153, 0.28);
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  max-width: 56ch;
+}
+
+.hero-fomo-note strong {
+  color: #6ee7b7;
+}
+
+/* ==========================================================================
+   USP Comparison Table
+   ========================================================================== */
+.compare-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.93rem;
+}
+
+.compare-table th,
+.compare-table td {
+  padding: 15px 18px;
+  text-align: left;
+  border-top: 1px solid var(--border);
+  vertical-align: middle;
+}
+
+.compare-table thead th {
+  border-top: 0;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  background: rgba(11, 15, 25, 0.55);
+}
+
+.compare-table thead th.col-pulse {
+  color: #bae6fd;
+  background: rgba(56, 189, 248, 0.12);
+}
+
+.compare-table tbody th {
+  width: 26%;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.compare-table td.col-pulse {
+  width: 40%;
+  background: rgba(56, 189, 248, 0.05);
+  color: var(--text);
+}
+
+.compare-table td.col-legacy {
+  width: 34%;
+  color: var(--text-muted);
+}
+
+.mark-yes {
+  color: var(--success);
+  font-weight: 800;
+  margin-right: 6px;
+}
+
+.mark-no {
+  color: var(--danger);
+  font-weight: 800;
+  margin-right: 6px;
+}
+
+/* ==========================================================================
+   Final FOMO CTA Band
+   ========================================================================== */
+.cta-band {
+  padding: 64px 0;
+}
+
+.cta-band-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 28px;
+  padding: 36px 34px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.12) 0%, rgba(99, 102, 241, 0.14) 55%, rgba(17, 24, 39, 0.96) 100%);
+  border: 1px solid rgba(56, 189, 248, 0.36);
+  box-shadow: var(--shadow-window);
+}
+
+.cta-band-copy {
+  max-width: 620px;
+}
+
+.cta-band-copy h2 {
+  margin: 14px 0 10px;
+  font-size: clamp(1.45rem, 2.6vw, 2rem);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.cta-band-copy p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.96rem;
+}
+
+.cta-band-copy strong {
+  color: #6ee7b7;
+}
+
+.cta-band-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* ==========================================================================
    Sticky Glassmorphic Header
    ========================================================================== */
 .site-header {
